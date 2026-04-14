@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Meal Finder App</title>
+  </head>
+  <body>
+    <nav class="navbar">
+      <h2 id="homeBtn" style="cursor: pointer">🍽️ Meal Finder</h2>
+
+      <div class="nav-actions">
+        <button id="darkBtn">🌙</button>
+        <button id="favBtn">❤ Favorites</button>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <h1>Find Your Favorite Meals 🍔</h1>
+
+      <div class="search-box">
+        <input type="text" id="search" placeholder="Search meals..." />
+        <button id="search-btn" type="button">Search</button>
+        <button id="randomBtn" type="button">🎲 Random</button>
+      </div>
+    </section>
+
+    <section class="category">
+      <select id="filter">
+        <option value="all">All</option>
+        <option value="Beef">Beef</option>
+        <option value="Chicken">Chicken</option>
+        <option value="Dessert">Dessert</option>
+        <option value="Vegetarian">Vegetarian</option>
+      </select>
+    </section>
+
+    <div id="loader" class="loader">
+      <div class="spinner"></div>
+    </div>
+
+    <div id="meals" class="meals-grid"></div>
+
+    <p id="noResult" class="no-result">No meals found 😢</p>
+
+    <div id="modal" class="modal">
+      <div class="modal-content" id="modalContent">
+        <span id="closeModal">❌</span>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
